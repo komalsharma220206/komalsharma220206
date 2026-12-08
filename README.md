@@ -80,11 +80,3 @@ Metro Mitra is a smart, location-aware metro companion Progressive Web App (PWA)
 - APIs: Geolocation APIs, Device Sensors, Web Notifications
 - Platform: Progressive Web App (PWA)
 
-✨ Key Features
-
-- Location-based journey assistance.
-- Smart metro destination reminders.
-- Device sensor-based movement estimation.
-- Web push notifications.
-- Installable, responsive PWA experience.
-
