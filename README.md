@@ -80,4 +80,14 @@ Metro Mitra is a smart, location-aware metro companion Progressive Web App (PWA)
 - Database: PostgreSQL
 - APIs: Geolocation APIs, Device Sensors, Web Notifications
 - Platform: Progressive Web App (PWA)
+<h2 align="center">🏆 Coding Achievements</h2>
 
+<p align="center">
+  <img src="https://img.shields.io/badge/C++-5%20Stars-ff69b4?style=for-the-badge&logo=cplusplus&logoColor=white"/>
+  <img src="https://img.shields.io/badge/C-4%20Stars-ff69b4?style=for-the-badge&logo=c&logoColor=white"/>
+</p>
+
+<p align="center">
+  <b>National Finalist — HackForge National Hackathon</b><br/>
+  Top 20 finalists among 400+ teams
+</p>
