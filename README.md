@@ -67,3 +67,24 @@ A browser-based 3D CAD platform that lets users create, edit, and export 3D mode
 
 **Tech Stack:** JavaScript · Three.js · MediaPipe · ONNX Runtime Web · Manifold CAD · Vite · Node.js · Python · ElevenLabs · Render
 
+🚇 Metro Mitra
+
+Metro Mitra is a smart, location-aware metro companion Progressive Web App (PWA) designed to make daily commuting seamless. It leverages geolocation, device sensors, and web notifications to provide journey reminders and help commuters avoid missing their destination.
+
+🛠️ Tech Stack
+
+- Frontend: React.js, Vite
+- Styling: Tailwind CSS
+- Backend: Node.js, Express.js
+- Database: PostgreSQL
+- APIs: Geolocation APIs, Device Sensors, Web Notifications
+- Platform: Progressive Web App (PWA)
+
+✨ Key Features
+
+- Location-based journey assistance.
+- Smart metro destination reminders.
+- Device sensor-based movement estimation.
+- Web push notifications.
+- Installable, responsive PWA experience.
+
