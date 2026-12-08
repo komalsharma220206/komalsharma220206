@@ -29,9 +29,7 @@
 
 <p align="center">
   <img height="180"
-  src="https://github-readme-stats.vercel.app/api?username=komalsharma220206&show_icons=true&theme=radical&title_color=ff69b4&icon_color=ff69b4&hide_border=true" />
-  
-</p>
+  src="https://github-readme-stats.vercel.app/api?username=komalsharma220206&show_icons=true&theme=radical&title_color=ff69b4&icon_color=ff69b4&hide_border=true" /></p>
 <br>
 ✨ Featured Projects
 
