@@ -80,3 +80,34 @@ Metro Mitra is a smart, location-aware metro companion Progressive Web App (PWA)
 - Database: PostgreSQL
 - APIs: Geolocation APIs, Device Sensors, Web Notifications
 - Platform: Progressive Web App (PWA)
+
+<div align="center">
+
+# ✦ WELCOME TO KOMAL'S WORLD ✦
+
+### Click the door to explore my creations.
+
+<a href="#my-projects">
+<img src="https://placehold.co/850x420/130812/ff69b4?text=%E2%97%88+ENTER+MY+WORLD+%E2%97%88&font=playfair-display"
+width="100%" />
+</a>
+
+</div>
+
+<div align="center">
+
+<a name="my-projects"></a>
+
+# 🎀 MY PROJECT UNIVERSE
+
+</div>
+
+| 🩷 AI & LEARNING | 🖤 DEVELOPMENT |
+|:---:|:---:|
+| **Metro Mitra** | **Scrap2Life** |
+| Smart Metro Companion | AI + Sustainability |
+| [Explore ↗](https://github.com/komalsharma220206/metro-mitra) | [Explore ↗](https://github.com/komalsharma220206/ScrapToLife) |
+| **Teach Chhota** | **KnowFlow** |
+| AI-powered EdTech | Interactive AI Learning |
+| [Explore ↗](#) | [Explore ↗](#) |
+</div>
