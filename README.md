@@ -81,33 +81,89 @@ Metro Mitra is a smart, location-aware metro companion Progressive Web App (PWA)
 - APIs: Geolocation APIs, Device Sensors, Web Notifications
 - Platform: Progressive Web App (PWA)
 
+
 <div align="center">
 
-# ✦ WELCOME TO KOMAL'S WORLD ✦
-
-### Click the door to explore my creations.
+<h1>✦ WELCOME TO KOMAL'S WORLD ✦</h1>
+<p><i>A little creativity, a lot of curiosity.</i></p>
 
 <a href="#my-projects">
-<img src="https://placehold.co/850x420/130812/ff69b4?text=%E2%97%88+ENTER+MY+WORLD+%E2%97%88&font=playfair-display"
-width="100%" />
+  <img src="./assets/double-door.svg"
+       width="90%"
+       alt="Pink and black double door - Click to enter"/>
 </a>
 
-</div>
-
-<div align="center">
-
-<a name="my-projects"></a>
-
-# 🎀 MY PROJECT UNIVERSE
+<p>♡ CLICK THE DOOR TO EXPLORE ♡</p>
 
 </div>
 
-| 🩷 AI & LEARNING | 🖤 DEVELOPMENT |
-|:---:|:---:|
-| **Metro Mitra** | **Scrap2Life** |
-| Smart Metro Companion | AI + Sustainability |
-| [Explore ↗](https://github.com/komalsharma220206/metro-mitra) | [Explore ↗](https://github.com/komalsharma220206/ScrapToLife) |
-| **Teach Chhota** | **KnowFlow** |
-| AI-powered EdTech | Interactive AI Learning |
-| [Explore ↗](#) | [Explore ↗](#) |
+<h2 align="center" id="my-projects">🎀 INSIDE MY CREATIVE UNIVERSE</h2>
+<p align="center">Some ideas I turned into reality.</p>
+
+<table width="100%">
+<tr>
+<td width="50%" align="center" valign="top">
+
+### 🎀 01. Metro Mitra
+
+Smart Metro Companion
+
+A commuter-focused project designed to make metro journeys smarter and more convenient.
+
+**Tech Stack:** React · JavaScript · CSS
+
+<a href="https://github.com/komalsharma220206/metro-mitra">
+<b>VIEW GITHUB REPOSITORY ↗</b>
+</a>
+
+</td>
+<td width="50%" align="center" valign="top">
+
+### 🖤 02. Scrap2Life
+
+AI + Sustainability
+
+A project focused on transforming waste into meaningful possibilities through technology.
+
+**Tech Stack:** React · Node.js · AI
+
+<a href="https://github.com/komalsharma220206/ScrapToLife">
+<b>VIEW GITHUB REPOSITORY ↗</b>
+</a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top">
+
+### 🎀 03. Teach Chhota
+
+AI-Powered EdTech
+
+An interactive learning platform using teach-back methodology to help students understand concepts.
+
+**Tech Stack:** React · Express · Gemini API · RAG
+
+<a href="YOUR_TEACH_CHHOTA_REPO">
+<b>VIEW GITHUB REPOSITORY ↗</b>
+</a>
+
+</td>
+<td width="50%" align="center" valign="top">
+
+### 🖤 04. KnowFlow
+
+AI + Interactive Learning
+
+A learning experience designed around teaching, feedback and identifying knowledge gaps.
+
+**Tech Stack:** React · AI · Node.js
+
+<a href="YOUR_KNOWFLOW_REPO">
+<b>VIEW GITHUB REPOSITORY ↗</b>
+</a>
+
+</td>
+</tr>
+</table>
 </div>
