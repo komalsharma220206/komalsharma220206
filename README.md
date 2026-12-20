@@ -10,9 +10,8 @@
 
 # 🎀 Hey I'm Komal 💗
 
-### 💻 Just a girl who loves turning ideas into code.
+### 💻 Just a girl who loves turning ideas into code
 
-✨ Building dreams, one commit at a time ✨
 
 💗 Full Stack Developer
 <br>
