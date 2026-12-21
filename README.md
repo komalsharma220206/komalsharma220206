@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://image-cdn.learnin.tw/bnextmedia/image/album/2025-03/img-1741231898-84754.jpg?w=1600&output=webp" width="300"/>
+  <img src="https://image-cdn.learnin.tw/bnextmedia/image/album/2025-03/img-1741231898-84754.jpg?w=1600&output=webp" width="300" height="200"/>
 </p>
 
 ![Profile Views](https://komarev.com/ghpvc/?username=komalsharma220206&color=blueviolet&style=for-the-badge&label=PROFILE+VIEWS)
